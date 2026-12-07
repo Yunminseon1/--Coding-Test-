@@ -1,9 +1,6 @@
 class Solution {
     public String solution(int n) {
-        StringBuilder sb = new StringBuilder(n);
-        for(int i = 0; i < n; i++){
-            sb.append(i % 2 == 0? "수" : "박");
-        }
-        return sb.toString();
+        String base = "수박".repeat(n/2);
+        return (n % 2 == 1) ? base + "수": base;
     }
 }
