@@ -1,11 +1,9 @@
 class Solution {
-    public long solution(int price, int money, int count) {        
-        long nPrice = 0;
-        
+    public long solution(int price, int money, int count) {
+        long total = 0;
         for (int i = 1; i <= count; i++) {
-            nPrice += i * price;
+            total += (long) price * i;
         }
-        
-        return nPrice - money >= 0 ? nPrice - money : 0;
+        return total > money ? total - money : 0L;
     }
 }
