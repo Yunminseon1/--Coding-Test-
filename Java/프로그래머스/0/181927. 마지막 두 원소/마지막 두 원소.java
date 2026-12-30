@@ -2,6 +2,7 @@ import java.util.Arrays;
 
 class Solution {
     public int[] solution(int[] num_list) {
+        
         int n = num_list.length;
         int last = num_list[n - 1];
         int prev = num_list[n - 2];
