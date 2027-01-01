@@ -1,16 +1,16 @@
 class Solution {
     public int solution(int[] num_list) {
-     StringBuilder odd = new StringBuilder();
-        StringBuilder even = new StringBuilder();
-        
-        for(int num : num_list){
-            if((num & 1) == 0){
-                even.append(num);
-            }else{
-                odd.append(num);
+        int even = 0; 
+        int odd = 0;  
+
+        for (int n : num_list) {
+            if ((n & 1) == 0) {
+                even = even * 10 + n;
+            } else {
+                odd = odd * 10 + n;
             }
         }
-        
-        return Integer.parseInt(odd.toString()) + Integer.parseInt(even.toString());
+
+        return even + odd;
     }
 }
